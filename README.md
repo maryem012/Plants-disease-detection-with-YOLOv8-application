@@ -1,0 +1,1 @@
+# Plants-disease-detection-with-YOLOv8-application
